@@ -1,35 +1,35 @@
 {
- "stand": "2026-12-15T12:00:00+01:00",
+ "stand": "2026-12-17T07:44:02+01:00",
  "quellen": [
   {
    "market": "Aldi Süd",
    "ok": true,
-   "anzahl": 41
+   "anzahl": 47
   },
   {
    "market": "Edeka",
    "ok": true,
-   "anzahl": 9
+   "anzahl": 11
   },
   {
    "market": "Kaufland",
    "ok": true,
-   "anzahl": 73
+   "anzahl": 192
   },
   {
    "market": "Lidl",
    "ok": true,
-   "anzahl": 20
+   "anzahl": 28
   },
   {
    "market": "Netto Marken-Discount",
    "ok": true,
-   "anzahl": 43
+   "anzahl": 69
   },
   {
    "market": "Penny",
    "ok": true,
-   "anzahl": 54
+   "anzahl": 83
   },
   {
    "market": "Rewe",
@@ -39,7 +39,7 @@
  ],
  "liste": [
   {
-   "name": "Trauben dunkel kernlos",
+   "name": "Natur Lieblinge Trauben dunkel kernlos",
    "price": 2.19,
    "market": "Aldi Süd",
    "amount": 500,
@@ -49,7 +49,7 @@
    "quelle": "website"
   },
   {
-   "name": "Knoblauch",
+   "name": "Natur Lieblinge Knoblauch",
    "price": 0.69,
    "market": "Aldi Süd",
    "amount": 200,
@@ -59,7 +59,7 @@
    "quelle": "website"
   },
   {
-   "name": "Datteltomaten",
+   "name": "Natur Lieblinge Datteltomaten",
    "price": 1.65,
    "market": "Aldi Süd",
    "amount": 500,
@@ -69,7 +69,7 @@
    "quelle": "website"
   },
   {
-   "name": "Orangen",
+   "name": "Natur Lieblinge Orangen",
    "price": 2.49,
    "market": "Aldi Süd",
    "amount": 2000,
@@ -79,7 +79,7 @@
    "quelle": "website"
   },
   {
-   "name": "Bio-Mandarinen",
+   "name": "Bio Naturland Mandarinen",
    "price": 2.39,
    "market": "Aldi Süd",
    "amount": 750,
@@ -89,7 +89,7 @@
    "quelle": "website"
   },
   {
-   "name": "Bio Rote Bete vakuumiert",
+   "name": "Bio Naturland Rote Bete vakuumiert",
    "price": 1.29,
    "market": "Aldi Süd",
    "amount": 500,
@@ -99,7 +99,7 @@
    "quelle": "website"
   },
   {
-   "name": "Rosenkohl",
+   "name": "Natur Lieblinge Rosenkohl",
    "price": 0.99,
    "market": "Aldi Süd",
    "amount": 750,
@@ -109,7 +109,7 @@
    "quelle": "website"
   },
   {
-   "name": "Speisezwiebeln gelb",
+   "name": "Natur Lieblinge Speisezwiebeln gelb",
    "price": 1.39,
    "market": "Aldi Süd",
    "amount": 1500,
@@ -119,7 +119,7 @@
    "quelle": "website"
   },
   {
-   "name": "Bio Pastinaken",
+   "name": "Bio Naturland Pastinaken",
    "price": 1.69,
    "market": "Aldi Süd",
    "amount": 400,
@@ -129,7 +129,7 @@
    "quelle": "website"
   },
   {
-   "name": "Radieschen",
+   "name": "Natur Lieblinge Radieschen",
    "price": 0.69,
    "market": "Aldi Süd",
    "amount": 250,
@@ -149,7 +149,17 @@
    "quelle": "website"
   },
   {
-   "name": "Zespri Kiwi Sungold",
+   "name": "Passionsfrüchte",
+   "price": 0.89,
+   "market": "Aldi Süd",
+   "amount": 1,
+   "unit": "Stk",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Zespri Kiwi SunGold",
    "price": 0.59,
    "market": "Aldi Süd",
    "amount": 1,
@@ -169,7 +179,7 @@
    "quelle": "website"
   },
   {
-   "name": "Bio Speisekartoffeln festkochend",
+   "name": "Nur Nur Natur Bio Speisekartoffeln festkochend",
    "price": 1.99,
    "market": "Aldi Süd",
    "amount": 1500,
@@ -179,7 +189,7 @@
    "quelle": "website"
   },
   {
-   "name": "Bio Karotten",
+   "name": "Nur Nur Natur Bio Naturland Karotten",
    "price": 1.11,
    "market": "Aldi Süd",
    "amount": 1000,
@@ -189,7 +199,7 @@
    "quelle": "website"
   },
   {
-   "name": "Meine Metzgerei Hähnchenschenkel XXL",
+   "name": "Meine Metzgerei Hähnchen-Schenkel mit Rückenstück XXL",
    "price": 8.49,
    "market": "Aldi Süd",
    "amount": 2000,
@@ -229,7 +239,7 @@
    "quelle": "website"
   },
   {
-   "name": "Fair & Gut Hähnchenbrustfilet XXL",
+   "name": "Fair & Gut Hähnchen-Brustfilet XXL",
    "price": 9.49,
    "market": "Aldi Süd",
    "amount": 800,
@@ -249,7 +259,7 @@
    "quelle": "website"
   },
   {
-   "name": "Cashewkerne",
+   "name": "Farmer Naturals Cashewkerne",
    "price": 2.49,
    "market": "Aldi Süd",
    "amount": 200,
@@ -259,7 +269,7 @@
    "quelle": "website"
   },
   {
-   "name": "All Seasons Himbeeren TK",
+   "name": "All Seasons Himbeeren (TK)",
    "price": 4.99,
    "market": "Aldi Süd",
    "amount": 500,
@@ -283,6 +293,16 @@
    "price": 0.89,
    "market": "Aldi Süd",
    "amount": 200,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Gourmet Finest Cuisine Vitel Tonné",
+   "price": 3.99,
+   "market": "Aldi Süd",
+   "amount": 160,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -319,7 +339,7 @@
    "quelle": "website"
   },
   {
-   "name": "Milsani Kochsahne Crème à la Cuisine",
+   "name": "Milsani Crème à la Cuisine Kochsahne 7 % oder 15 %",
    "price": 0.89,
    "market": "Aldi Süd",
    "amount": 250,
@@ -329,7 +349,7 @@
    "quelle": "website"
   },
   {
-   "name": "Gut Drei Eichen Lachsschinken",
+   "name": "Gut Drei Eichen Lachsschinken Aufschnitt",
    "price": 2.29,
    "market": "Aldi Süd",
    "amount": 150,
@@ -339,7 +359,7 @@
    "quelle": "website"
   },
   {
-   "name": "Raclette Variation",
+   "name": "Gourmet Finest Cuisine Raclette Variation",
    "price": 2.39,
    "market": "Aldi Süd",
    "amount": 200,
@@ -349,7 +369,7 @@
    "quelle": "website"
   },
   {
-   "name": "Le Gusto Pasta Sauce Sugo Bolognese",
+   "name": "Le Gusto Pasta-Sauce Basis Sugo (Bolognese, Basilikum, Arrabbiata)",
    "price": 1.69,
    "market": "Aldi Süd",
    "amount": 500,
@@ -359,27 +379,17 @@
    "quelle": "website"
   },
   {
-   "name": "Le Gusto Pasta Sauce Sugo Basilikum",
-   "price": 1.69,
+   "name": "Milsani Käsländer",
+   "price": 1.85,
    "market": "Aldi Süd",
-   "amount": 500,
+   "amount": 175,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "website"
   },
   {
-   "name": "Cucina Bronze Spaghetti",
-   "price": 1.29,
-   "market": "Aldi Süd",
-   "amount": 500,
-   "unit": "g",
-   "von": "2026-12-14",
-   "bis": "2026-12-19",
-   "quelle": "website"
-  },
-  {
-   "name": "Cucina Bronze Fusilli",
+   "name": "Cucina Bronze Spaghetti, Linguine, Fusilli oder Tortiglioni",
    "price": 1.29,
    "market": "Aldi Süd",
    "amount": 500,
@@ -399,10 +409,40 @@
    "quelle": "website"
   },
   {
-   "name": "Milsani Käsländer",
-   "price": 1.85,
+   "name": "Le Gusto Knoblauch granuliert",
+   "price": 0.95,
    "market": "Aldi Süd",
-   "amount": 175,
+   "amount": 90,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Fair & Gut Frischkäse-Fass",
+   "price": 1.49,
+   "market": "Aldi Süd",
+   "amount": 200,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Miracel Whip Salatcreme",
+   "price": 2.65,
+   "market": "Aldi Süd",
+   "amount": 500,
+   "unit": "ml",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Brunch Brotaufstrich",
+   "price": 1.89,
+   "market": "Aldi Süd",
+   "amount": 185,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -419,7 +459,17 @@
    "quelle": "website"
   },
   {
-   "name": "Rügenwalder Mühle Veganes Hack",
+   "name": "Wiltmann Genießer-Teller",
+   "price": 2.29,
+   "market": "Aldi Süd",
+   "amount": 80,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Rügenwalder Mühle Veganes Pfannen-Sortiment",
    "price": 3.29,
    "market": "Aldi Süd",
    "amount": 180,
@@ -429,27 +479,57 @@
    "quelle": "website"
   },
   {
-   "name": "Rügenwalder Mühle Vegane Schnitzel",
-   "price": 3.29,
+   "name": "Flying Goose Sauce",
+   "price": 4.49,
    "market": "Aldi Süd",
-   "amount": 180,
+   "amount": 455,
+   "unit": "ml",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Original Wagner Piccolinis",
+   "price": 3.69,
+   "market": "Aldi Süd",
+   "amount": 270,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "website"
   },
   {
-   "name": "Original Wagner Steinofenpizza Salami",
+   "name": "Original Wagner Steinofenpizza",
    "price": 3.49,
    "market": "Aldi Süd",
-   "amount": 320,
+   "amount": 350,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "website"
   },
   {
-   "name": "Tafeltrauben hell",
+   "name": "GUT&GÜNSTIG Eisbergsalat",
+   "price": 0.88,
+   "market": "Edeka",
+   "amount": 1,
+   "unit": "Stk",
+   "von": "2026-12-17",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Arla Kærgården Streichzart",
+   "price": 1.39,
+   "market": "Edeka",
+   "amount": 200,
+   "unit": "g",
+   "von": "2026-12-17",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "GUT&GÜNSTIG Tafeltrauben hell",
    "price": 1.99,
    "market": "Edeka",
    "amount": 500,
@@ -459,7 +539,7 @@
    "quelle": "website"
   },
   {
-   "name": "Pasta",
+   "name": "Barilla Pasta",
    "price": 0.79,
    "market": "Edeka",
    "amount": 500,
@@ -469,7 +549,7 @@
    "quelle": "website"
   },
   {
-   "name": "Zitronen",
+   "name": "EDEKA Bio Zitronen",
    "price": 1.11,
    "market": "Edeka",
    "amount": 500,
@@ -479,7 +559,7 @@
    "quelle": "website"
   },
   {
-   "name": "Riesenorangen",
+   "name": "EDEKA Herzstücke Riesenorangen",
    "price": 3.33,
    "market": "Edeka",
    "amount": 2000,
@@ -499,7 +579,17 @@
    "quelle": "website"
   },
   {
-   "name": "Feine Butter oder Streichzart",
+   "name": "Emmi Maxx (Bedientheke)",
+   "price": 2.49,
+   "market": "Edeka",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Meggle Feine Butter oder Streichzart",
    "price": 0.99,
    "market": "Edeka",
    "amount": 250,
@@ -509,37 +599,27 @@
    "quelle": "website"
   },
   {
-   "name": "Käsescheiben oder Reibekäse",
+   "name": "Milram Käsescheiben oder Reibekäse",
    "price": 1.49,
    "market": "Edeka",
-   "amount": 150,
+   "amount": 125,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "website"
   },
   {
-   "name": "Pesto oder Pastasauce",
+   "name": "Barilla Pesto oder Pastasauce",
    "price": 1.99,
    "market": "Edeka",
-   "amount": 400,
+   "amount": 190,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "website"
   },
   {
-   "name": "Eisbergsalat",
-   "price": 0.88,
-   "market": "Edeka",
-   "amount": 1,
-   "unit": "Stk",
-   "von": "2026-12-17",
-   "bis": "2026-12-19",
-   "quelle": "website"
-  },
-  {
-   "name": "KANZI Tafeläpfel",
+   "name": "KANZI Ital./dtsch. Tafeläpfel",
    "price": 1.99,
    "market": "Kaufland",
    "amount": 900,
@@ -549,7 +629,7 @@
    "quelle": "website"
   },
   {
-   "name": "Himbeeren",
+   "name": "DRISCOLL'S Portug./marokk. Himbeeren",
    "price": 2.99,
    "market": "Kaufland",
    "amount": 200,
@@ -559,7 +639,7 @@
    "quelle": "website"
   },
   {
-   "name": "Erdbeeren",
+   "name": "Griech./ägypt. Erdbeeren",
    "price": 2.99,
    "market": "Kaufland",
    "amount": 250,
@@ -569,17 +649,17 @@
    "quelle": "website"
   },
   {
-   "name": "Kulturheidelbeeren",
-   "price": 4.44,
+   "name": "Chin. Pomelo gelb oder rot, lose",
+   "price": 1.99,
    "market": "Kaufland",
-   "amount": 300,
-   "unit": "g",
+   "amount": 1,
+   "unit": "Stk",
    "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "website"
   },
   {
-   "name": "Bio-Bananen",
+   "name": "K-BIO ORGANIC Ecuador./dominik. Bio-Bananen",
    "price": 1.79,
    "market": "Kaufland",
    "amount": 1000,
@@ -589,7 +669,7 @@
    "quelle": "website"
   },
   {
-   "name": "Rucolasalat",
+   "name": "Ital. Rucolasalat",
    "price": 0.99,
    "market": "Kaufland",
    "amount": 125,
@@ -599,7 +679,7 @@
    "quelle": "website"
   },
   {
-   "name": "Babyspinat",
+   "name": "Ital. Babyspinat",
    "price": 0.99,
    "market": "Kaufland",
    "amount": 150,
@@ -609,7 +689,7 @@
    "quelle": "website"
   },
   {
-   "name": "Pflücksalat",
+   "name": "Ital. Pflücksalat",
    "price": 0.99,
    "market": "Kaufland",
    "amount": 125,
@@ -629,7 +709,17 @@
    "quelle": "website"
   },
   {
-   "name": "Kopfsalat",
+   "name": "Span. Bluccoli",
+   "price": 2.49,
+   "market": "Kaufland",
+   "amount": 2,
+   "unit": "Stk",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Dtsch./belg. Multicolor-Salat",
    "price": 1.49,
    "market": "Kaufland",
    "amount": 1,
@@ -639,7 +729,17 @@
    "quelle": "website"
   },
   {
-   "name": "Cocktailrispentomaten",
+   "name": "Dtsch./belg. Kopfsalat",
+   "price": 1.49,
+   "market": "Kaufland",
+   "amount": 1,
+   "unit": "Stk",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Marokk. Spitzpaprika, rot oder weiß",
    "price": 1.99,
    "market": "Kaufland",
    "amount": 500,
@@ -649,17 +749,7 @@
    "quelle": "website"
   },
   {
-   "name": "Spitzpaprika rot",
-   "price": 1.99,
-   "market": "Kaufland",
-   "amount": 500,
-   "unit": "g",
-   "von": "2026-12-14",
-   "bis": "2026-12-19",
-   "quelle": "website"
-  },
-  {
-   "name": "Sellerie, lose",
+   "name": "Dtsch. Sellerie, lose",
    "price": 0.99,
    "market": "Kaufland",
    "amount": 1000,
@@ -669,7 +759,7 @@
    "quelle": "website"
   },
   {
-   "name": "Spitzkohl, lose",
+   "name": "Dtsch./niederl. Spitzkohl, lose",
    "price": 0.99,
    "market": "Kaufland",
    "amount": 1,
@@ -679,7 +769,7 @@
    "quelle": "website"
   },
   {
-   "name": "Bio-Mini-Romanasalat",
+   "name": "K-BIO ORGANIC Span. Bio-Mini-Romanasalat",
    "price": 1.49,
    "market": "Kaufland",
    "amount": 2,
@@ -689,7 +779,7 @@
    "quelle": "website"
   },
   {
-   "name": "Walnüsse XXL",
+   "name": "K-CLASSIC Amerik./franz. Walnüsse XXL",
    "price": 3.99,
    "market": "Kaufland",
    "amount": 1000,
@@ -699,7 +789,7 @@
    "quelle": "website"
   },
   {
-   "name": "Kiwi gold",
+   "name": "ZESPRI Ital. Kiwi gold",
    "price": 3.49,
    "market": "Kaufland",
    "amount": 8,
@@ -709,7 +799,7 @@
    "quelle": "website"
   },
   {
-   "name": "Tafelbirnen",
+   "name": "XENIA Dtsch. Tafelbirnen",
    "price": 2.49,
    "market": "Kaufland",
    "amount": 800,
@@ -719,7 +809,7 @@
    "quelle": "website"
   },
   {
-   "name": "Avocados",
+   "name": "Kolumb./südafrik. Avocados",
    "price": 1.99,
    "market": "Kaufland",
    "amount": 2,
@@ -729,7 +819,27 @@
    "quelle": "website"
   },
   {
-   "name": "Tafeltrauben hell",
+   "name": "DRISCOLL'S Peruan. Kulturheidelbeeren",
+   "price": 4.99,
+   "market": "Kaufland",
+   "amount": 300,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "SANLUCAR Tunes. Karamell-Datteln, entsteint",
+   "price": 1.79,
+   "market": "Kaufland",
+   "amount": 200,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "SANLUCAR Peruan. Tafeltrauben, hell",
    "price": 2.99,
    "market": "Kaufland",
    "amount": 600,
@@ -739,7 +849,27 @@
    "quelle": "website"
   },
   {
-   "name": "Bio-Cocktailrispentomaten",
+   "name": "Madagass. Litschi",
+   "price": 2.99,
+   "market": "Kaufland",
+   "amount": 500,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Dtsch. Cherryrispentomaten, rot",
+   "price": 2.99,
+   "market": "Kaufland",
+   "amount": 200,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-BIO ORGANIC Span. Bio-Cocktailrispentomaten",
    "price": 1.99,
    "market": "Kaufland",
    "amount": 300,
@@ -749,7 +879,7 @@
    "quelle": "website"
   },
   {
-   "name": "Bioland Speisekartoffeln",
+   "name": "K-BIO ORGANIC Bioland dtsch. Speisekartoffeln",
    "price": 1.99,
    "market": "Kaufland",
    "amount": 1500,
@@ -759,7 +889,7 @@
    "quelle": "website"
   },
   {
-   "name": "Bioland Zwiebeln",
+   "name": "K-BIO ORGANIC Bioland dtsch. Zwiebeln",
    "price": 1.99,
    "market": "Kaufland",
    "amount": 1000,
@@ -769,7 +899,17 @@
    "quelle": "website"
   },
   {
-   "name": "Orangen",
+   "name": "K-BIO ORGANIC Bioland dtsch. Kräutertopf",
+   "price": 1.49,
+   "market": "Kaufland",
+   "amount": 1,
+   "unit": "Stk",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Span. Orangen",
    "price": 1.99,
    "market": "Kaufland",
    "amount": 2000,
@@ -779,7 +919,7 @@
    "quelle": "website"
   },
   {
-   "name": "Speisekartoffeln XXL",
+   "name": "Dtsch. Speisekartoffeln XXL",
    "price": 5.99,
    "market": "Kaufland",
    "amount": 7500,
@@ -789,7 +929,7 @@
    "quelle": "website"
   },
   {
-   "name": "Miniromatomaten XXL",
+   "name": "Marokk. Miniromatomaten XXL",
    "price": 3.33,
    "market": "Kaufland",
    "amount": 1000,
@@ -799,7 +939,7 @@
    "quelle": "website"
   },
   {
-   "name": "Clementinen XXL",
+   "name": "Span. Clementinen XXL",
    "price": 3.99,
    "market": "Kaufland",
    "amount": 2300,
@@ -809,17 +949,57 @@
    "quelle": "website"
   },
   {
-   "name": "K-PURLAND Schinkengulasch",
-   "price": 2.79,
+   "name": "K-GOLD EDITION Span. Clementinen",
+   "price": 2.49,
    "market": "Kaufland",
-   "amount": 500,
+   "amount": 750,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "website"
   },
   {
-   "name": "K-PURLAND Schweinenacken ohne Knochen",
+   "name": "Span. Auberginen, dünn",
+   "price": 2.49,
+   "market": "Kaufland",
+   "amount": 250,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-PURLAND Cevapcici XXL",
+   "price": 3.99,
+   "market": "Kaufland",
+   "amount": 600,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-PURLAND Kasseler Schälrippchen, vom Schwein, geräuchert",
+   "price": 5.49,
+   "market": "Kaufland",
+   "amount": 1000,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-PURLAND Kasseler Nussschinken",
+   "price": 6.49,
+   "market": "Kaufland",
+   "amount": 1000,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-PURLAND WERTSCHÄTZE Dicke Rippe/Brustrippe vom Schwein",
    "price": 4.99,
    "market": "Kaufland",
    "amount": 1000,
@@ -829,27 +1009,7 @@
    "quelle": "website"
   },
   {
-   "name": "K-PURLAND Kasseler Schmorrippchen",
-   "price": 5.99,
-   "market": "Kaufland",
-   "amount": 1000,
-   "unit": "g",
-   "von": "2026-12-14",
-   "bis": "2026-12-19",
-   "quelle": "website"
-  },
-  {
-   "name": "K-PURLAND Schweinerouladen",
-   "price": 7.97,
-   "market": "Kaufland",
-   "amount": 1000,
-   "unit": "g",
-   "von": "2026-12-14",
-   "bis": "2026-12-19",
-   "quelle": "website"
-  },
-  {
-   "name": "K-PURLAND Geschnetzeltes Ungarische Art",
+   "name": "K-PURLAND Schnelle Küche Geschnetzeltes Ungar. Art",
    "price": 3.33,
    "market": "Kaufland",
    "amount": 500,
@@ -859,17 +1019,57 @@
    "quelle": "website"
   },
   {
-   "name": "Cevapcici vom Rind",
-   "price": 3.99,
+   "name": "TILLMAN'S Spare Ribs BBQ",
+   "price": 8.98,
    "market": "Kaufland",
-   "amount": 400,
+   "amount": 1000,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "website"
   },
   {
-   "name": "K-PURLAND Sauerbraten vom Rind",
+   "name": "K-PURLAND WERTSCHÄTZE Rinderhackfleisch",
+   "price": 4.59,
+   "market": "Kaufland",
+   "amount": 500,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-PURLAND WERTSCHÄTZE Steakburger vom Rind",
+   "price": 3.99,
+   "market": "Kaufland",
+   "amount": 360,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-PURLAND WERTSCHÄTZE Rumpsteak",
+   "price": 20.96,
+   "market": "Kaufland",
+   "amount": 1000,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-PURLAND Rinderfilet am Stück",
+   "price": 34.98,
+   "market": "Kaufland",
+   "amount": 1000,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-PURLAND Rinderschmorbraten aus der Keule vom Jungbullen",
    "price": 13.99,
    "market": "Kaufland",
    "amount": 1000,
@@ -909,7 +1109,7 @@
    "quelle": "website"
   },
   {
-   "name": "Hähnchen-Cordon-Bleu XXL",
+   "name": "DAILY KITCHEN Hähnchen-Cordon-Bleu oder -Chili-Cheese XXL",
    "price": 6.49,
    "market": "Kaufland",
    "amount": 750,
@@ -919,20 +1119,70 @@
    "quelle": "website"
   },
   {
-   "name": "K-PURLAND Hackfleisch gemischt",
-   "price": 3.33,
+   "name": "BRÜNINGHOFF Kalbs-Rollbraten",
+   "price": 13.99,
    "market": "Kaufland",
-   "amount": 500,
+   "amount": 1000,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "website"
   },
   {
-   "name": "EBERSWALDER Wiener Würstchen",
+   "name": "GUTFRIED Corned Turkey",
+   "price": 1.39,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-CLASSIC Wiener Würstchen",
    "price": 2.49,
    "market": "Kaufland",
    "amount": 400,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-CLASSIC Fleischwurst",
+   "price": 0.79,
+   "market": "Kaufland",
+   "amount": 150,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "NOTHWANG Wurstspezialitäten",
+   "price": 1.39,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "MONTORSI Mortadella 4 Castelli",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 120,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "WILTMANN Bio-Fleischkäse oder Bio-Geflügel-Lyoner",
+   "price": 1.79,
+   "market": "Kaufland",
+   "amount": 80,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -949,10 +1199,60 @@
    "quelle": "website"
   },
   {
-   "name": "GUTFRIED Hähnchen- oder Putenbrust Aufschnitt",
+   "name": "MOSER Bauernschinken",
+   "price": 1.49,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "GUTFRIED Hähnchen- oder Putenbrust",
    "price": 1.79,
    "market": "Kaufland",
    "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Zungenwurst aus eigener Herstellung",
+   "price": 1.19,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "WILTMANN Leber-Pastete",
+   "price": 1.11,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-GOLD EDITION Jamón Serrano",
+   "price": 1.59,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-GOLD EDITION Jamón Serrano Gran Reserva",
+   "price": 1.59,
+   "market": "Kaufland",
+   "amount": 80,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -979,8 +1279,388 @@
    "quelle": "website"
   },
   {
+   "name": "PICK Ungar. Salami",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 84,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "WILTMANN Salami",
+   "price": 1.29,
+   "market": "Kaufland",
+   "amount": 80,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "REINERT Chambelle",
+   "price": 1.69,
+   "market": "Kaufland",
+   "amount": 80,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "WIESBAUER Sonntagsaufschnitt",
+   "price": 2.79,
+   "market": "Kaufland",
+   "amount": 200,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "WILTMANN Zwiebelwurst",
+   "price": 1.69,
+   "market": "Kaufland",
+   "amount": 200,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-GOLD EDITION Jamón Serrano Reserva",
+   "price": 19.99,
+   "market": "Kaufland",
+   "amount": 1000,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-GOLD EDITION Fuet-Salami",
+   "price": 2.99,
+   "market": "Kaufland",
+   "amount": 170,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-WERTSCHÄTZE Schweineschnitzel",
+   "price": 0.79,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Frenched Racks",
+   "price": 1.49,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Schweinefilet vom Ibérico-Schwein",
+   "price": 2.79,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-WERTSCHÄTZE Rinder-Entrecôte",
+   "price": 2.49,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Rinderbäckchen",
+   "price": 1.69,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Heilbronner Jungbulle Rinder-Suppenfleisch",
+   "price": 1.49,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-WERTSCHÄTZE Falsches Filet",
+   "price": 1.39,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Heilbronner Jungbulle Rinderrouladen",
+   "price": 1.89,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Heilbronner Jungbulle Rinderroastbeef",
+   "price": 2.79,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Heilbronner Jungbulle Rinderbraten Hals/Hohe Rippe",
+   "price": 1.59,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Heilbronner Jungbulle Rinderbeinscheiben",
+   "price": 1.29,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Heilbronner Jungbulle Rindergulasch",
+   "price": 1.59,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "REINERT Hähnchen in Aspik »Florida«",
+   "price": 1.29,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "PONNATH Le Buffet Tortensülze",
+   "price": 0.89,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "ZIMMERMANN Glühweinschinken",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "NOTHWANG Grobe Bratwurst",
+   "price": 1.49,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "SANPAREIL Leberpastete",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "NOTHWANG Scharfer Johann",
+   "price": 1.29,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
    "name": "NOTHWANG Delikatess-Schinkenspeck",
    "price": 1.29,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Jamón Serrano",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "NOTHWANG Paprika-Würstchen",
+   "price": 1.29,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "RÜGENWALDER MÜHLE Teewurst",
+   "price": 1.69,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Salami",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "GUTSMEISTER Salami",
+   "price": 1.49,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Puten-Innenfilet",
+   "price": 1.19,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-WERTSCHÄTZE Hähnchen-Keule",
+   "price": 0.69,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-WERTSCHÄTZE Hähnchenbrustfilet Teilstücke",
+   "price": 1.29,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Hirschbraten/-gulasch",
+   "price": 2.29,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Kalbsschnitzel",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Hirschrücken",
+   "price": 3.49,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Lammlachse",
+   "price": 3.99,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-WERTSCHÄTZE Hackfleisch gemischt von Schwein und Rind",
+   "price": 0.99,
    "market": "Kaufland",
    "amount": 100,
    "unit": "g",
@@ -999,6 +1679,116 @@
    "quelle": "website"
   },
   {
+   "name": "Viktoriabarschfilet",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Wolfsbarsch",
+   "price": 1.59,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Lotte de Mer/Seeteufel",
+   "price": 2.99,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Thunfischfilet",
+   "price": 3.49,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Makrele",
+   "price": 1.29,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Stremellachs",
+   "price": 3.29,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Goldlocke aus Tilapia heißgeräuchert",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Flusskrebssalat",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "SCHWARZWALDMILCH Bioland frische Heumilch, 3,8 % Fett",
+   "price": 1.69,
+   "market": "Kaufland",
+   "amount": 1000,
+   "unit": "ml",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "HOFGUT Crème fraîche, 32 % Fett",
+   "price": 1.11,
+   "market": "Kaufland",
+   "amount": 200,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "MEGGLE Kräuter-Butter Original",
+   "price": 1.49,
+   "market": "Kaufland",
+   "amount": 125,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
    "name": "MEGGLE Butter oder Streichzart",
    "price": 0.99,
    "market": "Kaufland",
@@ -1009,7 +1799,17 @@
    "quelle": "website"
   },
   {
-   "name": "MILU Speisequark 20 %",
+   "name": "KERRYGOLD Winterzauber",
+   "price": 2.49,
+   "market": "Kaufland",
+   "amount": 125,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "MILU Speisequark 20 % Fett i. Tr.",
    "price": 0.59,
    "market": "Kaufland",
    "amount": 200,
@@ -1019,8 +1819,18 @@
    "quelle": "website"
   },
   {
-   "name": "SACHSENMILCH Haltbare Vollmilch",
-   "price": 0.88,
+   "name": "MILU Speisequark 40 % Fett i. Tr.",
+   "price": 0.59,
+   "market": "Kaufland",
+   "amount": 200,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "LANDLIEBE Haltbare Landmilch, 1,5 oder 3,5 % Fett",
+   "price": 0.99,
    "market": "Kaufland",
    "amount": 1000,
    "unit": "ml",
@@ -1029,7 +1839,37 @@
    "quelle": "website"
   },
   {
-   "name": "PÈRE EUGÈNE Raclette-Scheiben",
+   "name": "GLÜCKSKLEE Sprüh-Sahne Finesse",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 250,
+   "unit": "ml",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "BERGADER Almzeit oder Bavaria Blu",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 175,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "SOIGNON Ziegenkäse-Rolle",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 150,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "ERMITAGE Raclette-Käse",
    "price": 2.99,
    "market": "Kaufland",
    "amount": 400,
@@ -1039,7 +1879,17 @@
    "quelle": "website"
   },
   {
-   "name": "GRÜNLÄNDER Schnittkäse",
+   "name": "KIRI Mit Sahne",
+   "price": 2.79,
+   "market": "Kaufland",
+   "amount": 180,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "GRÜNLÄNDER Dtsch. Schnittkäse",
    "price": 1.49,
    "market": "Kaufland",
    "amount": 140,
@@ -1059,7 +1909,17 @@
    "quelle": "website"
   },
   {
-   "name": "Grana Padano gerieben",
+   "name": "K-GOLD EDITION Le Gruyère",
+   "price": 3.19,
+   "market": "Kaufland",
+   "amount": 170,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-GOLD EDITION Grana Padano DOP, gerieben",
    "price": 2.79,
    "market": "Kaufland",
    "amount": 150,
@@ -1079,10 +1939,150 @@
    "quelle": "website"
   },
   {
-   "name": "Ziegen-Frischkäse Natur",
+   "name": "MIREE oder EXQUISA Frischkäsezubereitung",
+   "price": 0.99,
+   "market": "Kaufland",
+   "amount": 135,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "SOIGNON Ziegen-Frischkäse Natur",
    "price": 1.99,
    "market": "Kaufland",
    "amount": 150,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "BONBEL Franz. Butterkäse",
+   "price": 1.79,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "DER SPANIER Span. Schnittkäse",
+   "price": 1.79,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "SWITZERLAND Appenzeller Extra-Würzig",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "KÄSEREBELLEN Österr. Schnittkäse oder Hartkäse",
+   "price": 1.79,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "BAUER Diplomat Kümmel oder Jalapeño-Chili",
+   "price": 0.99,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "ERMITAGE Raclette",
+   "price": 0.79,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "BALDAUF KÄSE Orangenpfeffer-Bärlauch-Käse",
+   "price": 1.79,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Scamorza mind. 45 % Fett i. Tr.",
+   "price": 1.49,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "COMTÉ AOP Franz. Hartkäse",
+   "price": 1.69,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "SAINT ANDRÉ oder LE RUSTIQUE Franz. Weichkäse",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "GABRIEL COULET Roquefort AOP",
+   "price": 1.79,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-GOLD EDITION Röschen-Trilogie",
+   "price": 1.59,
+   "market": "Kaufland",
+   "amount": 750,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Ungar./poln. Gänsebrust",
+   "price": 16.99,
+   "market": "Kaufland",
+   "amount": 1000,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -1099,7 +2099,7 @@
    "quelle": "website"
   },
   {
-   "name": "Hafermastgans",
+   "name": "Poln. Hafermastgans",
    "price": 7.77,
    "market": "Kaufland",
    "amount": 1000,
@@ -1109,10 +2109,40 @@
    "quelle": "website"
   },
   {
-   "name": "Herzogin-Kartoffeln",
+   "name": "Ungar. Hafermastgans",
+   "price": 7.77,
+   "market": "Kaufland",
+   "amount": 1000,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "ORIGINAL WAGNER Die Backfrische oder Big City Pizza",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 310,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-GOLD EDITION Herzogin-Kartoffeln",
    "price": 1.39,
    "market": "Kaufland",
    "amount": 600,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "JERRY'S Prinzessbohnen mit Speck",
+   "price": 3.99,
+   "market": "Kaufland",
+   "amount": 360,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -1129,7 +2159,17 @@
    "quelle": "website"
   },
   {
-   "name": "WEIDA Lammbraten",
+   "name": "ALAKRANA Thunfisch",
+   "price": 5.99,
+   "market": "Kaufland",
+   "amount": 250,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "WEIDA Neuseel. Lammbraten",
    "price": 9.99,
    "market": "Kaufland",
    "amount": 1000,
@@ -1139,10 +2179,30 @@
    "quelle": "website"
   },
   {
-   "name": "FRIWEIKA Grüne Klöße",
-   "price": 1.39,
+   "name": "DER GUSTO Rehmedaillons",
+   "price": 7.99,
    "market": "Kaufland",
-   "amount": 750,
+   "amount": 300,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "BREFOOD Kaninchenteile oder -keulen",
+   "price": 8.99,
+   "market": "Kaufland",
+   "amount": 1000,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "SCHICK Schwäbischer Maultaschenteig",
+   "price": 2.59,
+   "market": "Kaufland",
+   "amount": 500,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -1159,6 +2219,26 @@
    "quelle": "website"
   },
   {
+   "name": "WILD Schwäb. Kartoffelsalat",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 750,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-GOLD EDITION Garnelensalat",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 175,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
    "name": "POPP Kartoffelsalat",
    "price": 1.89,
    "market": "Kaufland",
@@ -1169,10 +2249,50 @@
    "quelle": "website"
   },
   {
-   "name": "Norwegisches Lachsrückenfilet",
+   "name": "K-GOLD EDITION Antipasti-Variation",
+   "price": 2.22,
+   "market": "Kaufland",
+   "amount": 210,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-GOLD EDITION Norweg. Lachsrückenfilet",
    "price": 3.99,
    "market": "Kaufland",
    "amount": 125,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "NORDSEE Matjesfilets",
+   "price": 2.49,
+   "market": "Kaufland",
+   "amount": 200,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "VICI Surimi-Sticks",
+   "price": 1.39,
+   "market": "Kaufland",
+   "amount": 200,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "ODENWALD Wild-Preiselbeeren",
+   "price": 2.49,
+   "market": "Kaufland",
+   "amount": 220,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -1189,11 +2309,51 @@
    "quelle": "website"
   },
   {
+   "name": "KÜHNE Schlemmertöpfchen",
+   "price": 2.49,
+   "market": "Kaufland",
+   "amount": 530,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
    "name": "LACROIX Fond",
    "price": 1.99,
    "market": "Kaufland",
    "amount": 400,
    "unit": "ml",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "KÜHNE Sauce für Kartoffelsalat",
+   "price": 1.69,
+   "market": "Kaufland",
+   "amount": 250,
+   "unit": "ml",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "MAILLE Dijon-Senf",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 200,
+   "unit": "ml",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-GOLD EDITION Dijon-Senf",
+   "price": 1.11,
+   "market": "Kaufland",
+   "amount": 200,
+   "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "website"
@@ -1209,10 +2369,110 @@
    "quelle": "website"
   },
   {
-   "name": "Roggenmischbrot",
+   "name": "KÜHNE Condimento oder Balsamico",
+   "price": 2.99,
+   "market": "Kaufland",
+   "amount": 500,
+   "unit": "ml",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-GOLD EDITION Avocadoöl",
+   "price": 3.99,
+   "market": "Kaufland",
+   "amount": 250,
+   "unit": "ml",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "K-GOLD EDITION Steirisches Kürbiskernöl g. g. A.",
+   "price": 3.99,
+   "market": "Kaufland",
+   "amount": 250,
+   "unit": "ml",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Grüne Peperoni",
+   "price": 0.99,
+   "market": "Kaufland",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Gegrillte Champignons mit Frischkäse",
    "price": 1.49,
    "market": "Kaufland",
-   "amount": 1000,
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Baguette Parisienne",
+   "price": 0.79,
+   "market": "Kaufland",
+   "amount": 420,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Kastenweißbrot",
+   "price": 1.79,
+   "market": "Kaufland",
+   "amount": 750,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Weizenmischbrot »Anno 1688«",
+   "price": 1.99,
+   "market": "Kaufland",
+   "amount": 800,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Sauerteigbrötchen",
+   "price": 0.39,
+   "market": "Kaufland",
+   "amount": 1,
+   "unit": "Stk",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Dinkel-Bürli",
+   "price": 0.66,
+   "market": "Kaufland",
+   "amount": 1,
+   "unit": "Stk",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "LEIMER Mark- oder Gemüseklößchen",
+   "price": 0.79,
+   "market": "Kaufland",
+   "amount": 100,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -1229,8 +2489,8 @@
    "quelle": "website"
   },
   {
-   "name": "RIESA Eiernudeln",
-   "price": 1.11,
+   "name": "DORFMÜHLE Oberschwäbische Land-Nudeln",
+   "price": 1.99,
    "market": "Kaufland",
    "amount": 500,
    "unit": "g",
@@ -1249,10 +2509,20 @@
    "quelle": "website"
   },
   {
-   "name": "MONDAMIN Soßenbinder",
+   "name": "MONDAMIN Soßenbinder oder Mehlschwitze",
    "price": 1.29,
    "market": "Kaufland",
    "amount": 250,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "KÜCHENMEISTER Kartoffelmehl",
+   "price": 0.99,
+   "market": "Kaufland",
+   "amount": 500,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -1269,6 +2539,96 @@
    "quelle": "website"
   },
   {
+   "name": "Bio Mandarinen/Clementinen",
+   "price": 2.29,
+   "market": "Lidl",
+   "amount": 750,
+   "unit": "g",
+   "von": "2026-12-17",
+   "bis": "2026-12-19",
+   "quelle": "prospekt"
+  },
+  {
+   "name": "Galiamelone",
+   "price": 1.99,
+   "market": "Lidl",
+   "amount": 1,
+   "unit": "Stk",
+   "von": "2026-12-17",
+   "bis": "2026-12-19",
+   "quelle": "prospekt"
+  },
+  {
+   "name": "Rote Paprika, lose",
+   "price": 2.99,
+   "market": "Lidl",
+   "amount": 1000,
+   "unit": "g",
+   "von": "2026-12-17",
+   "bis": "2026-12-19",
+   "quelle": "prospekt"
+  },
+  {
+   "name": "Strauchtomaten, lose",
+   "price": 1.99,
+   "market": "Lidl",
+   "amount": 1000,
+   "unit": "g",
+   "von": "2026-12-17",
+   "bis": "2026-12-19",
+   "quelle": "prospekt"
+  },
+  {
+   "name": "Metzgerfrisch Frische Puten-Ministeaks XXL",
+   "price": 6.99,
+   "market": "Lidl",
+   "amount": 800,
+   "unit": "g",
+   "von": "2026-12-17",
+   "bis": "2026-12-19",
+   "quelle": "prospekt"
+  },
+  {
+   "name": "Metzgerfrisch Frische Schweine-Koteletts",
+   "price": 5.49,
+   "market": "Lidl",
+   "amount": 1000,
+   "unit": "g",
+   "von": "2026-12-17",
+   "bis": "2026-12-19",
+   "quelle": "prospekt"
+  },
+  {
+   "name": "Metzgerfrisch Frisches Rinder-Cevapcici XXL",
+   "price": 8.99,
+   "market": "Lidl",
+   "amount": 800,
+   "unit": "g",
+   "von": "2026-12-17",
+   "bis": "2026-12-19",
+   "quelle": "prospekt"
+  },
+  {
+   "name": "OLIVIA Ganzes Kaninchen",
+   "price": 10.99,
+   "market": "Lidl",
+   "amount": 1000,
+   "unit": "g",
+   "von": "2026-12-17",
+   "bis": "2026-12-19",
+   "quelle": "prospekt"
+  },
+  {
+   "name": "MSC Alaska Seelachsfilets nach Fish-&-Chips-Art",
+   "price": 3.99,
+   "market": "Lidl",
+   "amount": 400,
+   "unit": "g",
+   "von": "2026-12-17",
+   "bis": "2026-12-19",
+   "quelle": "prospekt"
+  },
+  {
    "name": "Granatapfel",
    "price": 0.89,
    "market": "Lidl",
@@ -1280,7 +2640,7 @@
   },
   {
    "name": "Orangen",
-   "price": 1.99,
+   "price": 1.88,
    "market": "Lidl",
    "amount": 2000,
    "unit": "g",
@@ -1329,7 +2689,7 @@
    "quelle": "prospekt"
   },
   {
-   "name": "Metzgerfrisch Rinder-Hackfleisch XXL",
+   "name": "Metzgerfrisch Frisches Rinder-Hackfleisch XXL",
    "price": 8.99,
    "market": "Lidl",
    "amount": 1000,
@@ -1339,7 +2699,7 @@
    "quelle": "prospekt"
   },
   {
-   "name": "Norwegische Lachsseite (je kg)",
+   "name": "Norwegische Lachsseite",
    "price": 13.29,
    "market": "Lidl",
    "amount": 1000,
@@ -1359,7 +2719,7 @@
    "quelle": "prospekt"
   },
   {
-   "name": "Metzgerfrisch Hähnchenflügel XXL",
+   "name": "Metzgerfrisch Frische Hähnchenflügel XXL",
    "price": 5.49,
    "market": "Lidl",
    "amount": 1100,
@@ -1369,7 +2729,7 @@
    "quelle": "prospekt"
   },
   {
-   "name": "Metzgerfrisch Hähnchen Brustfilets XXL",
+   "name": "Metzgerfrisch Frische Hähnchen-Brustfilets XXL",
    "price": 16.49,
    "market": "Lidl",
    "amount": 2000,
@@ -1379,7 +2739,7 @@
    "quelle": "prospekt"
   },
   {
-   "name": "Frischer Schweinebauch (je kg)",
+   "name": "Frischer Schweinebauch",
    "price": 3.99,
    "market": "Lidl",
    "amount": 1000,
@@ -1389,7 +2749,7 @@
    "quelle": "prospekt"
   },
   {
-   "name": "Metzgerfrisch grobe Bratwurst XXL",
+   "name": "Metzgerfrisch Frische grobe Bratwurst XXL",
    "price": 4.99,
    "market": "Lidl",
    "amount": 1200,
@@ -1399,72 +2759,62 @@
    "quelle": "prospekt"
   },
   {
-   "name": "Bio Mandarinen/Clementinen",
-   "price": 2.29,
-   "market": "Lidl",
-   "amount": 750,
-   "unit": "g",
-   "von": "2026-12-17",
-   "bis": "2026-12-19",
-   "quelle": "prospekt"
-  },
-  {
-   "name": "Rote Paprika lose (je kg)",
-   "price": 2.99,
-   "market": "Lidl",
-   "amount": 1000,
-   "unit": "g",
-   "von": "2026-12-17",
-   "bis": "2026-12-19",
-   "quelle": "prospekt"
-  },
-  {
-   "name": "Strauchtomaten lose (je kg)",
+   "name": "Milbona Käse für den Ofen",
    "price": 1.99,
    "market": "Lidl",
-   "amount": 1000,
+   "amount": 180,
    "unit": "g",
-   "von": "2026-12-17",
+   "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "prospekt"
   },
   {
-   "name": "Metzgerfrisch Puten-Ministeaks XXL",
-   "price": 6.99,
+   "name": "Milbona Mozzarella",
+   "price": 0.75,
    "market": "Lidl",
-   "amount": 800,
+   "amount": 125,
    "unit": "g",
-   "von": "2026-12-17",
+   "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "prospekt"
   },
   {
-   "name": "Metzgerfrisch Schweine-Koteletts",
-   "price": 5.49,
+   "name": "Milbona Cheddar",
+   "price": 1.59,
    "market": "Lidl",
-   "amount": 1000,
+   "amount": 175,
    "unit": "g",
-   "von": "2026-12-17",
+   "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "prospekt"
   },
   {
-   "name": "Metzgerfrisch Rinder-Cevapcici XXL",
-   "price": 8.99,
+   "name": "Milbona Gorgonzola DOP",
+   "price": 2.49,
    "market": "Lidl",
-   "amount": 800,
+   "amount": 200,
    "unit": "g",
-   "von": "2026-12-17",
+   "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "prospekt"
   },
   {
-   "name": "MSC Alaska Seelachsfilets",
-   "price": 3.99,
+   "name": "Milbona Backkäse",
+   "price": 2.99,
    "market": "Lidl",
-   "amount": 400,
+   "amount": 300,
    "unit": "g",
-   "von": "2026-12-17",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "prospekt"
+  },
+  {
+   "name": "Milbona Holländischer Ziegenkäse",
+   "price": 2.19,
+   "market": "Lidl",
+   "amount": 125,
+   "unit": "g",
+   "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "prospekt"
   },
@@ -1539,6 +2889,26 @@
    "quelle": "website"
   },
   {
+   "name": "Dr. Oetker Ristorante Pizza",
+   "price": 3.79,
+   "market": "Netto Marken-Discount",
+   "amount": 640,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Maggi Fix",
+   "price": 0.49,
+   "market": "Netto Marken-Discount",
+   "amount": 1,
+   "unit": "Stk",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
    "name": "Erdbeeren",
    "price": 2.99,
    "market": "Netto Marken-Discount",
@@ -1564,6 +2934,16 @@
    "market": "Netto Marken-Discount",
    "amount": 500,
    "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Jingold Kiwi rot",
+   "price": 1.69,
+   "market": "Netto Marken-Discount",
+   "amount": 3,
+   "unit": "Stk",
    "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "website"
@@ -1659,6 +3039,26 @@
    "quelle": "website"
   },
   {
+   "name": "Laugenbreze",
+   "price": 1.11,
+   "market": "Netto Marken-Discount",
+   "amount": 4,
+   "unit": "Stk",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Weltmeister-, Sonnenblumen-, Kürbiskernbrötchen und Körnerglück",
+   "price": 1.11,
+   "market": "Netto Marken-Discount",
+   "amount": 4,
+   "unit": "Stk",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
    "name": "Bio-Vitalbrot",
    "price": 1.79,
    "market": "Netto Marken-Discount",
@@ -1689,10 +3089,30 @@
    "quelle": "website"
   },
   {
+   "name": "Hintereisbein / Hinterhaxe",
+   "price": 2.99,
+   "market": "Netto Marken-Discount",
+   "amount": 1000,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
    "name": "Hackfleisch gemischt",
    "price": 3.49,
    "market": "Netto Marken-Discount",
    "amount": 500,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Leberkäs-Brät",
+   "price": 3.99,
+   "market": "Netto Marken-Discount",
+   "amount": 800,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -1729,6 +3149,26 @@
    "quelle": "website"
   },
   {
+   "name": "XXL Schweine- oder Hähnchenschnitzel",
+   "price": 2.69,
+   "market": "Netto Marken-Discount",
+   "amount": 250,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Rohschinken Spezialitäten",
+   "price": 1.11,
+   "market": "Netto Marken-Discount",
+   "amount": 80,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
    "name": "Schinkenwürfel",
    "price": 1.79,
    "market": "Netto Marken-Discount",
@@ -1749,7 +3189,37 @@
    "quelle": "website"
   },
   {
-   "name": "Giovanni Rana Pasta",
+   "name": "Leberpastete",
+   "price": 1.49,
+   "market": "Netto Marken-Discount",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Wurst Aufschnitt",
+   "price": 1.29,
+   "market": "Netto Marken-Discount",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Mehlig & Heller Familienwurst",
+   "price": 7.0,
+   "market": "Netto Marken-Discount",
+   "amount": 1000,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Giovanni Rana Pasta Limited Edition",
    "price": 3.49,
    "market": "Netto Marken-Discount",
    "amount": 250,
@@ -1759,20 +3229,20 @@
    "quelle": "website"
   },
   {
-   "name": "Müller Milchreis",
-   "price": 0.49,
+   "name": "Bresso Frischkäse-/- zubereitungen",
+   "price": 1.29,
    "market": "Netto Marken-Discount",
-   "amount": 200,
+   "amount": 150,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "website"
   },
   {
-   "name": "Bresso Frischkäse",
-   "price": 1.29,
+   "name": "YouCook Fertiggerichte",
+   "price": 3.99,
    "market": "Netto Marken-Discount",
-   "amount": 150,
+   "amount": 350,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -1783,6 +3253,16 @@
    "price": 1.99,
    "market": "Netto Marken-Discount",
    "amount": 150,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Coppenrath & Wiese kernig & kräftig Brötchen",
+   "price": 2.22,
+   "market": "Netto Marken-Discount",
+   "amount": 420,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -1809,10 +3289,100 @@
    "quelle": "website"
   },
   {
+   "name": "Französische Käseplatte",
+   "price": 5.99,
+   "market": "Netto Marken-Discount",
+   "amount": 300,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Italienische Salami-Spezialitäten",
+   "price": 1.89,
+   "market": "Netto Marken-Discount",
+   "amount": 70,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Carpaccio",
+   "price": 3.49,
+   "market": "Netto Marken-Discount",
+   "amount": 120,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "President Meersalz Butter",
+   "price": 2.79,
+   "market": "Netto Marken-Discount",
+   "amount": 250,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Feinkostsalate",
+   "price": 1.99,
+   "market": "Netto Marken-Discount",
+   "amount": 125,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Antipasti di Mare",
+   "price": 4.49,
+   "market": "Netto Marken-Discount",
+   "amount": 280,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Rispentomaten",
+   "price": 2.29,
+   "market": "Netto Marken-Discount",
+   "amount": 1000,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Fisch Trio",
+   "price": 7.99,
+   "market": "Netto Marken-Discount",
+   "amount": 240,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
    "name": "Mozzarella",
    "price": 0.99,
    "market": "Netto Marken-Discount",
    "amount": 125,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Premium Käsestücke Weihnachts-Spezialitäten",
+   "price": 2.49,
+   "market": "Netto Marken-Discount",
+   "amount": 120,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -1831,16 +3401,6 @@
   {
    "name": "Apfel Boskop",
    "price": 1.99,
-   "market": "Netto Marken-Discount",
-   "amount": 1000,
-   "unit": "g",
-   "von": "2026-12-14",
-   "bis": "2026-12-19",
-   "quelle": "website"
-  },
-  {
-   "name": "Rispentomaten",
-   "price": 2.29,
    "market": "Netto Marken-Discount",
    "amount": 1000,
    "unit": "g",
@@ -1869,6 +3429,36 @@
    "quelle": "website"
   },
   {
+   "name": "Steakhüfte vom Kalb",
+   "price": 2.59,
+   "market": "Netto Marken-Discount",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Pinsa Cesare",
+   "price": 1.49,
+   "market": "Netto Marken-Discount",
+   "amount": 230,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Knorr Soße",
+   "price": 0.79,
+   "market": "Netto Marken-Discount",
+   "amount": 500,
+   "unit": "ml",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
    "name": "Basmatireis",
    "price": 1.79,
    "market": "Netto Marken-Discount",
@@ -1889,10 +3479,30 @@
    "quelle": "website"
   },
   {
+   "name": "Königinpasteten",
+   "price": 1.49,
+   "market": "Netto Marken-Discount",
+   "amount": 150,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
    "name": "Barilla italienische Pasta",
    "price": 1.79,
    "market": "Netto Marken-Discount",
    "amount": 1000,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Pistazien",
+   "price": 3.69,
+   "market": "Netto Marken-Discount",
+   "amount": 300,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -1929,6 +3539,16 @@
    "quelle": "website"
   },
   {
+   "name": "BOBOLI Brotring mit Camembert",
+   "price": 3.99,
+   "market": "Penny",
+   "amount": 315,
+   "unit": "g",
+   "von": "2026-12-17",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
    "name": "BEST MOMENTS Frische Festtagspute",
    "price": 6.99,
    "market": "Penny",
@@ -1939,7 +3559,7 @@
    "quelle": "website"
   },
   {
-   "name": "MÜHLENHOF Puten-Rollbraten",
+   "name": "MÜHLENHOF Frischer Puten-Rollbraten",
    "price": 4.99,
    "market": "Penny",
    "amount": 800,
@@ -1949,7 +3569,7 @@
    "quelle": "website"
   },
   {
-   "name": "MÜHLENHOF Schweine-Medaillons",
+   "name": "MÜHLENHOF Frische Schweine-Medaillons",
    "price": 2.99,
    "market": "Penny",
    "amount": 400,
@@ -1959,7 +3579,7 @@
    "quelle": "website"
   },
   {
-   "name": "XXL Serrano-Schinken",
+   "name": "¡QUE VIVA ESPAÑA! XXL Serrano-Schinken",
    "price": 2.99,
    "market": "Penny",
    "amount": 200,
@@ -1999,36 +3619,6 @@
    "quelle": "website"
   },
   {
-   "name": "KÜHNE Rotkohl",
-   "price": 1.29,
-   "market": "Penny",
-   "amount": 680,
-   "unit": "g",
-   "von": "2026-12-17",
-   "bis": "2026-12-19",
-   "quelle": "website"
-  },
-  {
-   "name": "THOMY Öl",
-   "price": 1.99,
-   "market": "Penny",
-   "amount": 750,
-   "unit": "ml",
-   "von": "2026-12-17",
-   "bis": "2026-12-19",
-   "quelle": "website"
-  },
-  {
-   "name": "PUDA XXL Walnusskerne",
-   "price": 4.99,
-   "market": "Penny",
-   "amount": 500,
-   "unit": "g",
-   "von": "2026-12-17",
-   "bis": "2026-12-19",
-   "quelle": "website"
-  },
-  {
    "name": "BÜRGER Maultaschen",
    "price": 1.69,
    "market": "Penny",
@@ -2039,7 +3629,7 @@
    "quelle": "website"
   },
   {
-   "name": "MÜHLENHOF Hähnchen-Brustfilets",
+   "name": "MÜHLENHOF REGIONAL Frische Hähnchen-Brustfilets",
    "price": 4.99,
    "market": "Penny",
    "amount": 600,
@@ -2049,10 +3639,20 @@
    "quelle": "website"
   },
   {
-   "name": "MÜLLER Milch Reis",
-   "price": 0.44,
+   "name": "DR. OETKER Die Ofenfrische Salami",
+   "price": 1.99,
    "market": "Penny",
-   "amount": 200,
+   "amount": 390,
+   "unit": "g",
+   "von": "2026-12-18",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "DR. OETKER Die Ofenfrische Diavolo",
+   "price": 1.99,
+   "market": "Penny",
+   "amount": 405,
    "unit": "g",
    "von": "2026-12-18",
    "bis": "2026-12-19",
@@ -2063,6 +3663,36 @@
    "price": 1.99,
    "market": "Penny",
    "amount": 1000,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "LEERDAMMER Käsescheiben Original",
+   "price": 1.49,
+   "market": "Penny",
+   "amount": 140,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "LEERDAMMER Käsescheiben Käse-Trio",
+   "price": 1.49,
+   "market": "Penny",
+   "amount": 125,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "Fairtrade Litschi",
+   "price": 0.55,
+   "market": "Penny",
+   "amount": 100,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -2179,16 +3809,6 @@
    "quelle": "website"
   },
   {
-   "name": "LEERDAMMER Käsescheiben Original",
-   "price": 1.49,
-   "market": "Penny",
-   "amount": 140,
-   "unit": "g",
-   "von": "2026-12-14",
-   "bis": "2026-12-19",
-   "quelle": "website"
-  },
-  {
    "name": "ROUGETTE Ofenkäse",
    "price": 3.99,
    "market": "Penny",
@@ -2199,10 +3819,10 @@
    "quelle": "website"
   },
   {
-   "name": "ZOTT Sahnejoghurt",
-   "price": 0.44,
+   "name": "POPP Brotaufstrich",
+   "price": 1.19,
    "market": "Penny",
-   "amount": 140,
+   "amount": 150,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -2211,6 +3831,16 @@
   {
    "name": "BURGIS Festtagsknödel",
    "price": 1.79,
+   "market": "Penny",
+   "amount": 500,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "MC CAIN Airfryer Frites",
+   "price": 1.49,
    "market": "Penny",
    "amount": 500,
    "unit": "g",
@@ -2249,6 +3879,16 @@
    "quelle": "website"
   },
   {
+   "name": "HOCHLAND Sandwichscheiben",
+   "price": 2.69,
+   "market": "Penny",
+   "amount": 150,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
    "name": "NATURGUT Bio Reibekäse",
    "price": 1.59,
    "market": "Penny",
@@ -2269,11 +3909,71 @@
    "quelle": "website"
   },
   {
+   "name": "NATURGUT Bio Landbrötchen",
+   "price": 1.29,
+   "market": "Penny",
+   "amount": 280,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
    "name": "NATURGUT Bio Kräuter",
    "price": 0.89,
    "market": "Penny",
    "amount": 50,
    "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "NATURGUT Bio Käsestücke",
+   "price": 2.29,
+   "market": "Penny",
+   "amount": 200,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "NATURGUT Bio Lachsfilet",
+   "price": 6.99,
+   "market": "Penny",
+   "amount": 250,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "NATURGUT Bio Lorbeerblätter",
+   "price": 0.69,
+   "market": "Penny",
+   "amount": 5,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "NATURGUT Bio Mehl",
+   "price": 1.25,
+   "market": "Penny",
+   "amount": 1000,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "NATURGUT Bio Vanilleextrakt",
+   "price": 2.49,
+   "market": "Penny",
+   "amount": 50,
+   "unit": "ml",
    "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "website"
@@ -2289,7 +3989,7 @@
    "quelle": "website"
   },
   {
-   "name": "MÜHLENHOF Schweine-Minutensteaks",
+   "name": "MÜHLENHOF Frische Schweine-Minutensteaks",
    "price": 2.29,
    "market": "Penny",
    "amount": 400,
@@ -2299,7 +3999,7 @@
    "quelle": "website"
   },
   {
-   "name": "MÜHLENHOF Hähnchen-Geschnetzeltes",
+   "name": "MÜHLENHOF Frisches Hähnchen-Geschnetzeltes",
    "price": 6.99,
    "market": "Penny",
    "amount": 800,
@@ -2329,10 +4029,30 @@
    "quelle": "website"
   },
   {
-   "name": "MÜHLENHOF Delikatess Hinterschinken",
+   "name": "MÜHLENHOF XXL Delikatess Hinterschinken",
    "price": 1.99,
    "market": "Penny",
    "amount": 350,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "BERLINKI Kabanos",
+   "price": 1.79,
+   "market": "Penny",
+   "amount": 150,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "MÜHLENHOF XXL Delikatess Hähnchen-Wiener",
+   "price": 3.99,
+   "market": "Penny",
+   "amount": 600,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -2349,10 +4069,50 @@
    "quelle": "website"
   },
   {
+   "name": "WILTMANN Leberpastete",
+   "price": 1.49,
+   "market": "Penny",
+   "amount": 125,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "MÜHLENHOF Frische Puten-Medaillons",
+   "price": 4.99,
+   "market": "Penny",
+   "amount": 400,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
    "name": "BEST MOMENTS Lachsrückenfilet",
    "price": 3.99,
    "market": "Penny",
    "amount": 125,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "BEST MOMENTS Lachsfilet gegrillt",
+   "price": 2.49,
+   "market": "Penny",
+   "amount": 110,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "BEST MOMENTS Sockeye Wildlachs",
+   "price": 4.79,
+   "market": "Penny",
+   "amount": 115,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -2389,10 +4149,40 @@
    "quelle": "website"
   },
   {
+   "name": "BEST MOMENTS Schlemmerlachs",
+   "price": 3.99,
+   "market": "Penny",
+   "amount": 350,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
    "name": "BEST MOMENTS Rosenkohl oder Rahmgemüse",
    "price": 1.99,
    "market": "Penny",
    "amount": 500,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "BEST MOMENTS Senf",
+   "price": 0.99,
+   "market": "Penny",
+   "amount": 170,
+   "unit": "ml",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "BEST MOMENTS Hirschroulade",
+   "price": 3.99,
+   "market": "Penny",
+   "amount": 400,
    "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
@@ -2419,6 +4209,76 @@
    "quelle": "website"
   },
   {
+   "name": "BEST MOMENTS Französische Käsespezialitäten",
+   "price": 5.99,
+   "market": "Penny",
+   "amount": 300,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "BEST MOMENTS Frischkäsegipfel",
+   "price": 1.99,
+   "market": "Penny",
+   "amount": 90,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "BEST MOMENTS Meraner Schinken",
+   "price": 2.29,
+   "market": "Penny",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "BEST MOMENTS Festtagsaufschnitt",
+   "price": 1.99,
+   "market": "Penny",
+   "amount": 120,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "BEST MOMENTS Schinken",
+   "price": 1.69,
+   "market": "Penny",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "BEST MOMENTS Salami-Trio",
+   "price": 1.99,
+   "market": "Penny",
+   "amount": 100,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "BEST MOMENTS Ciabatta",
+   "price": 1.99,
+   "market": "Penny",
+   "amount": 300,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
    "name": "BEST MOMENTS Meeresfrüchte",
    "price": 2.22,
    "market": "Penny",
@@ -2429,11 +4289,51 @@
    "quelle": "website"
   },
   {
+   "name": "MAGGI Suppe",
+   "price": 0.59,
+   "market": "Penny",
+   "amount": 1200,
+   "unit": "ml",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
    "name": "FUCHS Fond",
    "price": 1.99,
    "market": "Penny",
    "amount": 400,
    "unit": "ml",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "MIRACEL WHIP Salatcreme",
+   "price": 1.49,
+   "market": "Penny",
+   "amount": 500,
+   "unit": "ml",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "BARILLA Pesto Genovese",
+   "price": 3.49,
+   "market": "Penny",
+   "amount": 190,
+   "unit": "g",
+   "von": "2026-12-14",
+   "bis": "2026-12-19",
+   "quelle": "website"
+  },
+  {
+   "name": "BARILLA Pesto Rosso",
+   "price": 3.49,
+   "market": "Penny",
+   "amount": 200,
+   "unit": "g",
    "von": "2026-12-14",
    "bis": "2026-12-19",
    "quelle": "website"
@@ -2469,7 +4369,7 @@
    "quelle": "website"
   },
   {
-   "name": "Grüne Kiwi",
+   "name": "GrÃ¼ne Kiwi",
    "price": 0.29,
    "market": "Rewe",
    "amount": 1,
@@ -2519,7 +4419,7 @@
    "quelle": "website"
   },
   {
-   "name": "Chicorée",
+   "name": "ChicorÃ©e",
    "price": 1.69,
    "market": "Rewe",
    "amount": 500,
@@ -2529,7 +4429,7 @@
    "quelle": "website"
   },
   {
-   "name": "Frische Kräuter Petersilie",
+   "name": "Frische KrÃ¤uter Petersilie",
    "price": 0.69,
    "market": "Rewe",
    "amount": 40,
@@ -2559,7 +4459,7 @@
    "quelle": "website"
   },
   {
-   "name": "Frische Kräuter Schnittlauch",
+   "name": "Frische KrÃ¤uter Schnittlauch",
    "price": 0.69,
    "market": "Rewe",
    "amount": 25,
@@ -2569,7 +4469,7 @@
    "quelle": "website"
   },
   {
-   "name": "Rote Bio Tafeläpfel",
+   "name": "Rote Bio TafelÃ¤pfel",
    "price": 1.89,
    "market": "Rewe",
    "amount": 550,
@@ -2619,7 +4519,7 @@
    "quelle": "website"
   },
   {
-   "name": "Speisemöhren",
+   "name": "SpeisemÃ¶hren",
    "price": 1.11,
    "market": "Rewe",
    "amount": 1000,
@@ -2639,7 +4539,7 @@
    "quelle": "website"
   },
   {
-   "name": "Grüne Tafelbirnen",
+   "name": "GrÃ¼ne Tafelbirnen",
    "price": 1.69,
    "market": "Rewe",
    "amount": 1000,
@@ -2659,7 +4559,7 @@
    "quelle": "website"
   },
   {
-   "name": "Philadelphia Frischkäse",
+   "name": "Philadelphia FrischkÃ¤se",
    "price": 0.88,
    "market": "Rewe",
    "amount": 195,
@@ -2669,7 +4569,7 @@
    "quelle": "website"
   },
   {
-   "name": "Krone Räucher-Lachs",
+   "name": "Krone RÃ¤ucher-Lachs",
    "price": 3.99,
    "market": "Rewe",
    "amount": 150,
@@ -2689,7 +4589,7 @@
    "quelle": "website"
   },
   {
-   "name": "Dr. Oetker Crème fraîche",
+   "name": "Dr. Oetker CrÃ¨me fraÃ®che",
    "price": 0.99,
    "market": "Rewe",
    "amount": 150,
@@ -2739,7 +4639,7 @@
    "quelle": "website"
   },
   {
-   "name": "Tante Fanny Butter Blätterteig",
+   "name": "Tante Fanny Butter BlÃ¤tterteig",
    "price": 1.99,
    "market": "Rewe",
    "amount": 280,
@@ -2759,7 +4659,7 @@
    "quelle": "website"
   },
   {
-   "name": "Wilhelm Brandenburg Wiener Würstchen",
+   "name": "Wilhelm Brandenburg Wiener WÃ¼rstchen",
    "price": 0.77,
    "market": "Rewe",
    "amount": 100,
@@ -2829,7 +4729,7 @@
    "quelle": "website"
   },
   {
-   "name": "REWE Feine Welt Mais-Hähnchen-Schnitzel",
+   "name": "REWE Feine Welt Mais-HÃ¤hnchen-Schnitzel",
    "price": 17.9,
    "market": "Rewe",
    "amount": 1000,
@@ -2849,7 +4749,7 @@
    "quelle": "website"
   },
   {
-   "name": "Hähnchen Cordon bleu",
+   "name": "HÃ¤hnchen Cordon bleu",
    "price": 5.99,
    "market": "Rewe",
    "amount": 750,
@@ -2879,7 +4779,7 @@
    "quelle": "website"
   },
   {
-   "name": "Bürger Schupfnudeln oder Eierspätzle",
+   "name": "BÃ¼rger Schupfnudeln oder EierspÃ¤tzle",
    "price": 3.69,
    "market": "Rewe",
    "amount": 1000,
@@ -2909,7 +4809,7 @@
    "quelle": "website"
   },
   {
-   "name": "Iglo Rahm-Königsgemüse",
+   "name": "Iglo Rahm-KÃ¶nigsgemÃ¼se",
    "price": 2.39,
    "market": "Rewe",
    "amount": 500,
@@ -2929,7 +4829,7 @@
    "quelle": "website"
   },
   {
-   "name": "Iglo Gemüse-Ideen Pilz-Pfanne",
+   "name": "Iglo GemÃ¼se-Ideen Pilz-Pfanne",
    "price": 2.39,
    "market": "Rewe",
    "amount": 480,
@@ -2959,7 +4859,7 @@
    "quelle": "website"
   },
   {
-   "name": "Kühne Rotkohl",
+   "name": "KÃ¼hne Rotkohl",
    "price": 1.22,
    "market": "Rewe",
    "amount": 680,
@@ -2979,7 +4879,7 @@
    "quelle": "website"
   },
   {
-   "name": "De Cecco Olivenöl",
+   "name": "De Cecco OlivenÃ¶l",
    "price": 5.99,
    "market": "Rewe",
    "amount": 500,
@@ -2989,7 +4889,7 @@
    "quelle": "website"
   },
   {
-   "name": "Pfanni Knödel",
+   "name": "Pfanni KnÃ¶del",
    "price": 1.49,
    "market": "Rewe",
    "amount": 200,
@@ -3009,7 +4909,7 @@
    "quelle": "website"
   },
   {
-   "name": "Ben’s Original Express-Reis",
+   "name": "Benâ€™s Original Express-Reis",
    "price": 1.49,
    "market": "Rewe",
    "amount": 250,
